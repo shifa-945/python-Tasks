@@ -1,0 +1,13 @@
+# name=input("enter your name:")
+# age=int (input("enter your age:"))
+# print(f"hello, {name}! you are {age} year old")
+
+
+# a=[1,2,3,5,8]
+# print(a[2])
+
+a=int(input("enter a numbber:"))
+b=int(input("enter another number:"))
+
+sum=a+b
+print(sum)
